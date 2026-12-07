@@ -221,3 +221,35 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Environment variables
+.env.*
+!.env.example
+
+# Azure Functions
+local.settings.json
+.azure/
+.azurefunctions/
+
+# Private keys and certificates
+*.pem
+*.key
+*.pfx
+*.ppk
+
+# Local data
+data/raw/
+data/processed/
+data/temp/
+
+# Database storage
+postgres_data/
+mysql_data/
+
+# Frontend
+node_modules/
+.next/
+
+# Operating system
+.DS_Store
+Thumbs.db
