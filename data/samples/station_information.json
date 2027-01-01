@@ -1,0 +1,77 @@
+{
+  "lastUpdatedOther": 1796668113,
+  "ttl": 3600,
+  "data": {
+    "stations": [
+      {
+        "station_id": 380891087,
+        "stationCode": "4007",
+        "name": "Place de la Bastille - Bourdon",
+        "lat": 48.852364355271,
+        "lon": 2.3681089282036,
+        "capacity": 35,
+        "rental_methods": [
+          "CREDITCARD"
+        ],
+        "station_opening_hours": null
+      },
+      {
+        "station_id": 54000564,
+        "stationCode": "10019",
+        "name": "Paradis - Hauteville",
+        "lat": 48.874999954666755,
+        "lon": 2.3522757401923404,
+        "capacity": 31,
+        "rental_methods": [
+          "CREDITCARD"
+        ],
+        "station_opening_hours": null
+      },
+      {
+        "station_id": 442739463,
+        "stationCode": "3004",
+        "name": "Place de la République - Temple",
+        "lat": 48.867211201859,
+        "lon": 2.3635464370545,
+        "capacity": 18,
+        "rental_methods": [
+          "CREDITCARD"
+        ],
+        "station_opening_hours": null
+      },
+      {
+        "station_id": 54000538,
+        "stationCode": "3006",
+        "name": "Mairie du 3ème",
+        "lat": 48.864461781391,
+        "lon": 2.3617628216743,
+        "capacity": 32,
+        "rental_methods": [
+          "CREDITCARD"
+        ],
+        "station_opening_hours": null
+      },
+      {
+        "station_id": 48800374,
+        "stationCode": "4017",
+        "name": "Place de l'Hôtel de Ville",
+        "lat": 48.8573314,
+        "lon": 2.351458,
+        "capacity": 14,
+        "rental_methods": [
+          "CREDITCARD"
+        ],
+        "station_opening_hours": null
+      },
+      {
+        "station_id": 20635651817,
+        "stationCode": "2202",
+        "name": "Réaumur - Montmartre",
+        "lat": 48.86791186523,
+        "lon": 2.3448715883461,
+        "capacity": 38,
+        "station_opening_hours": null
+      }
+    ]
+  }
+}
